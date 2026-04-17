@@ -1,0 +1,12 @@
+﻿Field	Type	Null	Key	Default	Extra
+id	int(11)	NO	PRI	NULL	auto_increment
+nombre	varchar(60)	YES		NULL	
+apellido	varchar(60)	YES		NULL	
+email	varchar(200)	YES		NULL	
+password	varchar(60)	YES		NULL	
+matricula	varchar(255)	YES		NULL	
+carreraId	varchar(100)	NO	MUL	NULL	
+especialidadId	varchar(255)	NO	MUL	NULL	
+estatus	int(11)	NO		NULL	
+registrado	date	YES		NULL	
+actualizado	date	YES		NULL	
